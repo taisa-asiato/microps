@@ -27,7 +27,7 @@ struct net_device {
     struct net_device *next;
     unsigned int index;
     char name[IFNAMSIZ];
-    uint16_t type;
+    uint16_t type; // NET_DEVICE_TYPE
     uint16_t mtu;
     uint16_t flags;
     uint16_t hlen;
