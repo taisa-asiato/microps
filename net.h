@@ -26,6 +26,7 @@
 #define NET_IFACE_FAMILY_IP   1
 #define NET_IFACE_FAMILY_IPV6 2
 
+// cast
 #define NET_IFACE(x) ((struct net_iface *)(x))
 
 /*
@@ -37,6 +38,7 @@
 
 struct net_device {
     struct net_device *next;
+    struct net_iface * ifaces;
     unsigned int index;
     char name[IFNAMSIZ];
     uint16_t type; // NET_DEVICE_TYPE
